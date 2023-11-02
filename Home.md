@@ -7,4 +7,4 @@ https://cmlleusden.nl/handleidingen-fijnstofmeter.html
 
 Config opensensemap.org
 Fake sensor SEN55 and use SPS30 and SCD30
-bin/picture/opensensemapfk.JPG
+![Config opensensemap.org](https://github.com/FijnStofGroep/sensors-software-Leusden/blob/master/bin/picture/opensensemapfk.JPG)
